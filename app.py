@@ -147,7 +147,6 @@ if page == "Overview":
             prices = pd.to_numeric(df[TARGET], errors="coerce").dropna()
             if not prices.empty:
                 st.subheader("House Price Distribution")
-                st.histogram = None
                 st.bar_chart(prices.value_counts(bins=15).sort_index())
     else:
         st.info("Dataset file not found. Add house_price_prediction_dataset.csv to the repository root.")
